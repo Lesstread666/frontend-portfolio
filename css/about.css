@@ -35,6 +35,12 @@
     color: var(--color-text-primary);
 }
 
+.skills-columns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+}
+
 .about-skills ul {
     list-style: none;
     padding-left: 0;
@@ -55,5 +61,9 @@
     .about-intro,
     .about-skills {
         padding: 0 0.5rem;
+    }
+
+    .skills-columns {
+        grid-template-columns: 1fr;
     }
 }
